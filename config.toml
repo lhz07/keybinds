@@ -1,0 +1,43 @@
+[iTerm]
+open.localized_name = "iTerm2"
+
+[[iTerm.keybinds]]
+key = "alt+KeyT"
+action = '''
+    tell application "iTerm"
+    create window with default profile
+    end tell
+'''
+
+[Finder]
+[[Finder.keybinds]]
+key = "alt+KeyE"
+action = '''
+    tell application "Finder"
+    	make new Finder window to home
+    	activate
+    end tell
+'''
+
+['Google Chrome']
+open.localized_name = "Google Chrome"
+
+[['Google Chrome'.keybinds]]
+key = "alt+KeyW"
+action = '''
+    tell application "Google Chrome"
+    	make new window
+    end tell
+'''
+
+[Zed]
+open.localized_name = "Zed"
+[[Zed.keybinds]]
+key = "alt+KeyC"
+action = '''
+tell application "System Events"
+	tell application process "Zed"
+		click menu item "New Window" of menu "File" of menu bar 1
+	end tell
+end tell
+'''
