@@ -1,5 +1,6 @@
 [iTerm]
 open.localized_name = "iTerm2"
+open.path = "/Applications/iTerm.app"
 
 [[iTerm.keybinds]]
 key = "alt+KeyT"
@@ -21,6 +22,7 @@ action = '''
 
 ['Google Chrome']
 open.localized_name = "Google Chrome"
+open.path = "/Applications/Google Chrome.app"
 
 [['Google Chrome'.keybinds]]
 key = "alt+KeyW"
@@ -32,6 +34,7 @@ action = '''
 
 [Zed]
 open.localized_name = "Zed"
+open.path = "/Applications/Zed.app"
 [[Zed.keybinds]]
 key = "alt+KeyC"
 action = '''

@@ -4,8 +4,10 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+block2 = "0.6.2"
 global-hotkey = { version = "0.7.0", features = ["serde"] }
 objc2 = "0.6.3"
-objc2-app-kit = "0.3.2"
+objc2-app-kit = { version = "0.3.2", features = ["NSApplication", "NSWorkspace", "NSRunningApplication", "NSTableView", "NSResponder", "block2"], default-features = false }
+objc2-foundation = { version = "0.3.2", features = ["NSAppleScript", "NSDictionary", "NSString", "NSURL"], default-features = false }
 serde = { version = "1.0.228", features = ["derive"] }
 toml = "0.9.8"
